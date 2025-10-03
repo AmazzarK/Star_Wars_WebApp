@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Wars</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="title">
+                STAR WARS
+            </h1>
+            <p class="subtitle">Discover random characters from a galaxy far, far away...</p>
+        </header>
+
+        <main>
+            <div class="action-section">
+                <button id="fetchBtn" class="fetch-button">
+                    Get Random Character
+                </button>
+            </div>
+
+            <div id="characterCard" class="character-card hidden">
+                <div id="loadingState" class="loading-state">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <p>Loading character data...</p>
+                </div>
+
+                <div id="errorState" class="error-state hidden">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <p>Oops! There was an error fetching the character data.</p>
+                    <p class="error-message">Please try again.</p>
+                </div>
+
+                <div id="characterInfo" class="character-info hidden">
+                    <div class="character-header">
+                        <h2 id="characterName" class="character-name"></h2>
+                    </div>
+                    
+                    <div class="character-details">
+                        <div class="detail-item">
+                            <i class="fas fa-ruler-vertical"></i>
+                            <span class="label">Height:</span>
+                            <span id="characterHeight" class="value"></span>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <i class="fas fa-venus-mars"></i>
+                            <span class="label">Gender:</span>
+                            <span id="characterGender" class="value"></span>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <i class="fas fa-birthday-cake"></i>
+                            <span class="label">Birth Year:</span>
+                            <span id="characterBirthYear" class="value"></span>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <i class="fas fa-globe"></i>
+                            <span class="label">Homeworld:</span>
+                            <span id="characterHomeworld" class="value"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>May the Force be with you!</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
